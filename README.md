@@ -108,9 +108,13 @@ Build a structured publishing schedule and simplify your content marketing workf
 
 ## 🌐 About TrendVisionz
 
-TrendVisionz is a digital publication offering insights, resources and practical online tools for creators, marketers, professionals and businesses.
+TrendVisionz is a digital publication and resource platform offering practical insights, free online tools and digital productivity solutions for creators, marketers, SEO professionals, developers and businesses.
 
-Explore the complete collection of [free online tools](https://trendvisionz.com/tools/).
+### Explore Our Free Digital Tools
+
+- [Smart Content Calendar Generator](https://trendvisionz.com/content-calendar-generator/) — Plan, organise and manage your content publishing strategy.
+- [Website Technology Detector](https://trendvisionz.com/website-technology-detector/) — Discover website technologies, hosting infrastructure and technical configurations.
+- [Free Online Tools](https://trendvisionz.com/tools/) — Explore digital utilities for SEO, image optimisation, content creation and productivity.
 
 ---
 
